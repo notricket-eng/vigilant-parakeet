@@ -1,10 +1,4 @@
--- Inline version: the Library source is embedded below instead of being loaded from a URL.
 
-	--========================================================--
-	-- PASTE THE FULL CONTENTS OF Library.lua BETWEEN THE TWO
-	-- MARKERS BELOW (replace the "PASTE HERE" line).
-	-- Do NOT remove the wrapper lines around it.
-	--========================================================--
 		local Library = (function()
 
 		local cloneref = (cloneref or clonereference or function(instance: any)
@@ -18600,3 +18594,11 @@
 
 
 
+
+local Options = Library.Options
+local Toggles = Library.Toggles
+
+Library.ThemeManager = ThemeManager
+Library.SaveManager = SaveManager
+
+return Library
